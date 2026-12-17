@@ -1,1 +1,5 @@
-alert("uh, oh!")
+<<<<<<< HEAD
+console.log("Hello World!")
+=======
+console.log("Hello World!")
+>>>>>>> trouble
